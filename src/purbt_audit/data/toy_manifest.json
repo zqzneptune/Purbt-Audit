@@ -1,0 +1,54 @@
+{
+ "op3_toy": {
+  "bytes": 816991,
+  "cells": 3060,
+  "context_col": "context",
+  "control_label": "control",
+  "doi": "GEO GSE279945; NeurIPS 2024 Datasets and Benchmarks (OP3)",
+  "file": "op3_toy.h5ad",
+  "genes": 400,
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "perturbation_col": "perturbation",
+  "perturbations": [
+   "AT 7867",
+   "BMS-265246",
+   "Buspirone",
+   "CC-401",
+   "HMN-214",
+   "SLx-2119"
+  ],
+  "regime": "primary-cell chemical perturbation, donor replicates, few cells per condition",
+  "replicate_col": "replicate",
+  "sha256": "2aeba8bb8339ee495e13ccc9a8ae324d93e361d4cec4e1686f8f59adc636b461",
+  "source": "Szalata et al. 2024, NeurIPS Datasets and Benchmarks, Open Problems perturbation prediction (GEO GSE279945)",
+  "subsampling_seed": 123456,
+  "title": "OP3 PBMC (B, myeloid and T cells; donors 1 and 2; 24 h)"
+ },
+ "sciplex3_toy": {
+  "bytes": 491606,
+  "cells": 2700,
+  "context_col": "context",
+  "control_label": "control",
+  "doi": "10.1126/science.aax6234; scPerturb 10.5281/zenodo.13350497",
+  "file": "sciplex3_toy.h5ad",
+  "genes": 400,
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "perturbation_col": "perturbation",
+  "perturbations": [
+   "Disulfiram",
+   "Roscovitine (Seliciclib,CYC202)",
+   "Sodium Phenylbutyrate",
+   "Triamcinolone Acetonide",
+   "Tubastatin A HCl",
+   "Valproic acid sodium salt (Sodium valproate)"
+  ],
+  "regime": "chemical perturbation, sparse counts, two replicate plates of cells, three cell lines",
+  "replicate_col": "replicate",
+  "sha256": "9a9c49308a0b60bd5999860a1541f69588c78b78e1853106b491cd51ad289bb9",
+  "source": "Srivatsan et al. 2020, Science 367:45-51, via the scPerturb collection (Peidli et al. 2024, Nat Methods)",
+  "subsampling_seed": 123456,
+  "title": "sci-Plex 3 (A549, K562, MCF7; two replicates; 24 h; 10 uM)"
+ }
+}
