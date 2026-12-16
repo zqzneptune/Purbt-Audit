@@ -8,9 +8,13 @@ ranking would later rest on. It returns a four-flag audit card and the tables be
 next to its leaderboard.
 
 * Repository: <https://github.com/zqzneptune/Purbt-Audit>
+* Technical digest (December 16, 2026): <https://zqzneptune.github.io/cases/purbt-audit/>
 * License: MIT for the code ([`LICENSE`](LICENSE)); the bundled toy data keep their upstream CC BY 4.0 licenses ([`DATA_LICENSES.md`](DATA_LICENSES.md))
 * Python 3.11 or newer; depends on numpy, scipy, pandas and anndata
-* Deep-dive guide: [`docs/CONCEPTS_AND_CHECKLIST.md`](docs/CONCEPTS_AND_CHECKLIST.md)
+* Full specification: [`docs/CONCEPTS_AND_CHECKLIST.md`](docs/CONCEPTS_AND_CHECKLIST.md)
+
+![Audit design, positive-control ceiling inflation, and the replicate-plate LS paradox](docs/assets/figure1_overview.png)
+*Overview of the pre-ranking audit design comparing same-sample half-cell controls against independent biological replicates. For a concise walkthrough of findings across six multi-context perturbation atlases, read the [technical digest](https://zqzneptune.github.io/cases/purbt-audit/).*
 
 ## Contents
 
@@ -73,6 +77,9 @@ A short overview; definitions, formulas and interpretation rules are in [`docs/C
   term of the shift, and `T` is the remaining unit-specific treated variation. With control half-splits `N = N_samp + N_excess`
   (finite-cell sampling of the controls, and control drift beyond sampling). The two readouts are the **control-noise share `N/E`** and
   the **reproducible shift bound `R/E`**, the most of the shift that a prediction from the context alone could recover.
+
+![Context-Shift Decomposition across multi-context perturbation datasets](docs/assets/figure3_csd.png)
+*Exact Context-Shift Decomposition (`E = R + N + T`) partitioning per-context offsets into reproducible signal (`R`), control-pool noise (`N`), and treated variation (`T`). See the [technical digest](https://zqzneptune.github.io/cases/purbt-audit/) for the full cross-modal summary.*
 
 ## Installation
 

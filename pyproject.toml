@@ -36,6 +36,7 @@ purbt-audit = "purbt_audit.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/zqzneptune/Purbt-Audit"
+Documentation = "https://zqzneptune.github.io/cases/purbt-audit/"
 Repository = "https://github.com/zqzneptune/Purbt-Audit"
 Issues = "https://github.com/zqzneptune/Purbt-Audit/issues"
 Changelog = "https://github.com/zqzneptune/Purbt-Audit/blob/main/CHANGELOG.md"
